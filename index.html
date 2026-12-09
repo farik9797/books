@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Персональные сказки: демо-книги Telegram-бота</title>
+  <meta name="description" content="Бот делает сказку-книжку, где главный герой ваш ребёнок. Полистайте четыре демо-книги: две для мальчиков, две для девочек.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Sofia+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Разделы">
+    <div class="nav__pill">
+      <a class="nav__mark" href="#top">Персональные сказки</a>
+      <ul class="nav__links">
+        <li><a href="#books">Книги</a></li>
+        <li><a href="#how">Как работает</a></li>
+        <li><a href="#read">Полистать</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="container">
+        <h1>Сказка, где ваш ребёнок в главной роли</h1>
+        <p class="lead">Пришлите фото в Telegram, и бот соберёт книгу на 10 страниц.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#read">Полистать книжку</a>
+          <a class="btn" href="#how">Как это работает</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="books" aria-labelledby="books-h">
+      <div class="container">
+        <div class="head">
+          <h2 id="books-h">Четыре демо-книги</h2>
+          <p class="lead">Тексты готовы. Вместо иллюстраций пока описание сцены: картинки нарисует бот по фото ребёнка.</p>
+        </div>
+        <ul class="books">
+          <li><a class="book book--pink" href="books/boy_space_timur.pdf"><h3>Тимур и планета, которая разучилась петь</h3><span class="book__meta">Космос, робот Болтик</span><span class="book__foot"><span class="tag">Для мальчика</span><span class="book__open">Скачать PDF</span></span></a></li>
+          <li><a class="book book--lime" href="books/boy_dino_artyom.pdf"><h3>Артём и малыш трицератопс</h3><span class="book__meta">Динозавры, детёныш Тип</span><span class="book__foot"><span class="tag">Для мальчика</span><span class="book__open">Скачать PDF</span></span></a></li>
+          <li><a class="book book--ink" href="books/girl_kingdom_alisa.pdf"><h3>Алиса и королевство без красок</h3><span class="book__meta">Королевство, дракончик Пип</span><span class="book__foot"><span class="tag">Для девочки</span><span class="book__open">Скачать PDF</span></span></a></li>
+          <li><a class="book book--white" href="books/girl_sea_amina.pdf"><h3>Амина и жемчужина морского маяка</h3><span class="book__meta">Подводный мир, дельфин Брызг</span><span class="book__foot"><span class="tag">Для девочки</span><span class="book__open">Скачать PDF</span></span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="read" class="reader" aria-labelledby="read-h">
+      <div class="container">
+        <div class="head">
+          <h2 id="read-h">Полистайте книжку целиком</h2>
+          <p class="lead">Все страницы, от обложки до последней.</p>
+        </div>
+        <div class="chips" role="tablist" aria-label="Книга">
+          <button class="chip" role="tab" id="tab-boy_space_timur" aria-controls="p-boy_space_timur" aria-selected="true">Тимур</button>
+          <button class="chip" role="tab" id="tab-boy_dino_artyom" aria-controls="p-boy_dino_artyom" aria-selected="false" tabindex="-1">Артём</button>
+          <button class="chip" role="tab" id="tab-girl_kingdom_alisa" aria-controls="p-girl_kingdom_alisa" aria-selected="false" tabindex="-1">Алиса</button>
+          <button class="chip" role="tab" id="tab-girl_sea_amina" aria-controls="p-girl_sea_amina" aria-selected="false" tabindex="-1">Амина</button>
+        </div>
+      <div class="book-panel" role="tabpanel" id="p-boy_space_timur" aria-labelledby="tab-boy_space_timur">
+        <ul class="spread" tabindex="0" aria-label="Страницы книги «Тимур и планета, которая разучилась петь»">
+          <li class="blank" aria-hidden="true"></li>
+          <li><img src="books/boy_space_timur/00.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», обложка" decoding="async"></li>
+          <li><img src="books/boy_space_timur/01.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 1" decoding="async"></li>
+          <li><img src="books/boy_space_timur/02.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 2" decoding="async"></li>
+          <li><img src="books/boy_space_timur/03.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 3" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/04.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 4" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/05.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 5" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/06.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 6" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/07.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 7" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/08.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 8" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/09.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 9" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_space_timur/10.jpg" width="768" height="1024" alt="«Тимур и планета, которая разучилась петь», страница 10" decoding="async" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="book-panel" role="tabpanel" id="p-boy_dino_artyom" aria-labelledby="tab-boy_dino_artyom">
+        <ul class="spread" tabindex="0" aria-label="Страницы книги «Артём и малыш трицератопс»">
+          <li class="blank" aria-hidden="true"></li>
+          <li><img src="books/boy_dino_artyom/00.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», обложка" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/01.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 1" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/02.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 2" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/03.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 3" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/04.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 4" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/05.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 5" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/06.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 6" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/07.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 7" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/08.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 8" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/09.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 9" decoding="async" loading="lazy"></li>
+          <li><img src="books/boy_dino_artyom/10.jpg" width="768" height="1024" alt="«Артём и малыш трицератопс», страница 10" decoding="async" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="book-panel" role="tabpanel" id="p-girl_kingdom_alisa" aria-labelledby="tab-girl_kingdom_alisa">
+        <ul class="spread" tabindex="0" aria-label="Страницы книги «Алиса и королевство без красок»">
+          <li class="blank" aria-hidden="true"></li>
+          <li><img src="books/girl_kingdom_alisa/00.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», обложка" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/01.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 1" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/02.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 2" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/03.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 3" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/04.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 4" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/05.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 5" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/06.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 6" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/07.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 7" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/08.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 8" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/09.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 9" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_kingdom_alisa/10.jpg" width="768" height="1024" alt="«Алиса и королевство без красок», страница 10" decoding="async" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="book-panel" role="tabpanel" id="p-girl_sea_amina" aria-labelledby="tab-girl_sea_amina">
+        <ul class="spread" tabindex="0" aria-label="Страницы книги «Амина и жемчужина морского маяка»">
+          <li class="blank" aria-hidden="true"></li>
+          <li><img src="books/girl_sea_amina/00.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», обложка" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/01.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 1" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/02.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 2" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/03.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 3" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/04.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 4" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/05.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 5" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/06.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 6" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/07.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 7" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/08.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 8" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/09.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 9" decoding="async" loading="lazy"></li>
+          <li><img src="books/girl_sea_amina/10.jpg" width="768" height="1024" alt="«Амина и жемчужина морского маяка», страница 10" decoding="async" loading="lazy"></li>
+        </ul>
+      </div>
+        <div class="pager" hidden>
+          <button type="button" data-step="-1">Назад</button>
+          <output aria-live="polite">1 из 6</output>
+          <button type="button" data-step="1">Дальше</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" aria-labelledby="themes-h">
+      <div class="container themes">
+        <div class="head">
+          <h2 id="themes-h">Восемь тем и своя</h2>
+          <p class="lead">Свою тему достаточно написать одной фразой, например «спасает котят на воздушном шаре».</p>
+        </div>
+        <ul class="stickers">
+          <li>Новый год</li>
+          <li>Космос</li>
+          <li>Королевство</li>
+          <li>Пираты</li>
+          <li>Динозавры</li>
+          <li>Подводный мир</li>
+          <li>Футбол</li>
+          <li>Сказочный лес</li>
+          <li>Своя тема</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-h">
+      <div class="container">
+        <div class="head">
+          <h2 id="how-h">Как работает бот</h2>
+        </div>
+        <ol class="steps">
+          <li class="step"><h3>Фото</h3><p>Лицо крупно и чётко, хороший свет, без фильтров.</p></li>
+          <li class="step"><h3>Герой</h3><p>Бот рисует мультяшный портрет. Не понравился, пришлите другое фото.</p></li>
+          <li class="step"><h3>Имя и тема</h3><p>Мальчик или девочка, одна из восьми тем или своя.</p></li>
+          <li class="step"><h3>Книга</h3><p>Обложка и 10 страниц приходят в чат одним PDF.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__letter">
+        <p>Это демо. Бот ещё не запущен: книги выше собраны из готовых сценариев, без фото и без иллюстраций. Когда бот заработает, здесь появится ссылка на него.</p>
+        <p class="footer__sign">Декабрь 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const tabs = [...document.querySelectorAll('.chip')];
+      const pager = document.querySelector('.pager');
+      const out = pager.querySelector('output');
+      const [prev, next] = pager.querySelectorAll('button');
+      const smooth = matchMedia('(prefers-reduced-motion: no-preference)').matches ? 'smooth' : 'auto';
+      let rail = document.querySelector('.book-panel .spread');
+
+      const update = () => {
+        const total = Math.round(rail.scrollWidth / rail.clientWidth) || 1;
+        const at = Math.min(total, Math.round(rail.scrollLeft / rail.clientWidth) + 1);
+        out.textContent = `${at} из ${total}`;
+        prev.disabled = at <= 1;
+        next.disabled = at >= total;
+      };
+      const show = (tab) => {
+        tabs.forEach((t) => {
+          const on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        rail = document.getElementById(tab.getAttribute('aria-controls')).querySelector('.spread');
+        rail.scrollLeft = 0;
+        update();
+      };
+
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => show(t));
+        t.addEventListener('keydown', (e) => {
+          const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+          if (!d) return;
+          const n = tabs[(i + d + tabs.length) % tabs.length];
+          n.focus();
+          show(n);
+        });
+      });
+      pager.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+        rail.scrollBy({ left: Number(b.dataset.step) * rail.clientWidth, behavior: smooth });
+      }));
+      document.querySelectorAll('.spread').forEach((r) => r.addEventListener('scroll', () => r === rail && update(), { passive: true }));
+      addEventListener('resize', update);
+      pager.hidden = false;
+      show(tabs[0]);
+    })();
+  </script>
+</body>
+</html>

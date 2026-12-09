@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.gsap)document.documentElement.classList.remove("js")},3000)</script>
 </head>
 <body id="top">
   <header class="nav">
@@ -30,27 +31,27 @@
     <section class="hero">
       <div class="container hero__in">
         <div class="hero__text">
-          <h1>Сказка, где ваш ребёнок — <span>главный герой</span></h1>
-          <p class="hero__lead">Создайте уникальную книгу с именем, внешностью и приключениями вашего ребенка всего за 3 шага.</p>
-          <div class="hero__actions">
+          <h1 data-reveal>Сказка, где ваш ребёнок — <span>главный герой</span></h1>
+          <p class="hero__lead" data-reveal>Создайте уникальную книгу с именем, внешностью и приключениями вашего ребенка всего за 3 шага.</p>
+          <div class="hero__actions" data-reveal>
             <a class="btn btn--violet" href="#how">Создать книгу <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             <a class="btn btn--ghost" href="#how"><span class="play"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></span>Как это работает</a>
           </div>
           <ul class="badges">
-            <li><img class="mult" src="img/badge-shield.webp" alt="" width="32" height="38">Безопасно<br>и надёжно</li>
-            <li><img class="mult" src="img/badge-bolt.webp" alt="" width="30" height="38">Быстро<br>и просто</li>
-            <li><img class="mult" src="img/badge-heart.webp" alt="" width="34" height="34">Подарок,<br>который запомнится</li>
+            <li data-reveal><img class="mult" src="img/badge-shield.webp" alt="" width="32" height="38">Безопасно<br>и надёжно</li>
+            <li data-reveal><img class="mult" src="img/badge-bolt.webp" alt="" width="30" height="38">Быстро<br>и просто</li>
+            <li data-reveal><img class="mult" src="img/badge-heart.webp" alt="" width="34" height="34">Подарок,<br>который запомнится</li>
           </ul>
         </div>
-        <img class="hero__art" src="img/hero.webp" alt="Мальчик лежит на облаке и смотрит в раскрытую книгу, из неё вырастают замок, ракета и робот" width="614" height="334">
+        <img class="hero__art" data-reveal src="img/hero.webp" alt="Мальчик лежит на облаке и смотрит в раскрытую книгу, из неё вырастают замок, ракета и робот" width="614" height="334">
       </div>
     </section>
 
     <section id="books" class="books" aria-labelledby="books-h">
       <div class="container">
-        <h2 id="books-h">Четыре <span>демо-книги</span></h2>
-        <p class="books__lead">Смотрите примеры наших сказок, созданных для детей с любовью</p>
-        <div class="shelf">
+        <h2 id="books-h" data-reveal>Четыре <span>демо-книги</span></h2>
+        <p class="books__lead" data-reveal>Смотрите примеры наших сказок, созданных для детей с любовью</p>
+        <div class="shelf" data-reveal>
           <div class="shelf__in">
             <img src="img/books.webp" alt="Четыре книги: для Тимура про космос, для Артёма про динозавров, для Алисы про королевство, для Амины про подводный мир" width="1216" height="872">
           <a class="cover" href="books/boy_space_timur.pdf" style="left:2.5%;top:25.2%;width:26.7%;height:65.4%" aria-label="Скачать PDF: «Тимур и планета, которая разучилась петь»"></a>
@@ -64,7 +65,7 @@
 
     <section id="read" class="reader" aria-labelledby="read-h">
       <div class="container">
-        <div class="panel">
+        <div class="panel" data-reveal>
           <div class="panel__text">
             <span class="pill"><svg class="ico ico--star" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>Просмотр книги</span>
             <h2 id="read-h">Полистайте книжку целиком</h2>
@@ -154,28 +155,28 @@
 
     <section id="why" class="why" aria-labelledby="why-h">
       <div class="container why__in">
-        <div class="why__text">
+        <div class="why__text" data-reveal>
           <p class="kicker">Почему выбирают BookMagic?</p>
           <h2 id="why-h">Воспоминания на всю жизнь</h2>
           <p>Персональная книга — это больше, чем подарок. Это эмоции, которые остаются навсегда.</p>
         </div>
         <ul class="why__cards">
-            <li class="why-card"><img class="mult" src="img/why-star.webp" alt="" width="54" height="44"><p><b>100%</b> уникальный контент</p></li>
-            <li class="why-card"><img class="mult" src="img/why-heart.webp" alt="" width="54" height="46"><p>Индивидуальный подход</p></li>
-            <li class="why-card"><img class="mult" src="img/why-shield.webp" alt="" width="54" height="52"><p>Идеальный подарок</p></li>
-            <li class="why-card"><img class="mult" src="img/why-gift.webp" alt="" width="60" height="62"><p>Безопасно для детей</p></li>
+            <li class="why-card" data-reveal><img class="mult" src="img/why-star.webp" alt="" width="54" height="44"><p><b>100%</b> уникальный контент</p></li>
+            <li class="why-card" data-reveal><img class="mult" src="img/why-heart.webp" alt="" width="54" height="46"><p>Индивидуальный подход</p></li>
+            <li class="why-card" data-reveal><img class="mult" src="img/why-shield.webp" alt="" width="54" height="52"><p>Идеальный подарок</p></li>
+            <li class="why-card" data-reveal><img class="mult" src="img/why-gift.webp" alt="" width="60" height="62"><p>Безопасно для детей</p></li>
         </ul>
       </div>
     </section>
 
     <section id="how" class="how" aria-labelledby="how-h">
       <div class="container">
-        <h2 id="how-h" class="lined">Как работает BookMagic</h2>
+        <h2 id="how-h" class="lined" data-reveal>Как работает BookMagic</h2>
         <ol class="steps">
-          <li class="step"><span class="step__num">1</span><p>Загрузите фото вашего ребенка</p><img class="mult" src="img/step-photo.webp" alt="" width="116" height="116" loading="lazy"><span class="step__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></li>
-          <li class="step"><span class="step__num">2</span><p>Выберите сюжет и стиль книги</p><img class="mult" src="img/step-books.webp" alt="" width="74" height="84" loading="lazy"><span class="step__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></li>
-          <li class="step"><span class="step__num">3</span><p>Персонализируйте историю</p><img class="mult" src="img/step-hat.webp" alt="" width="86" height="94" loading="lazy"><span class="step__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></li>
-          <li class="step"><span class="step__num">4</span><p>Получите готовую книгу и дарите радость!</p><img class="mult" src="img/step-gift.webp" alt="" width="90" height="104" loading="lazy"></li>
+          <li class="step" data-reveal><span class="step__num">1</span><p>Загрузите фото вашего ребенка</p><img class="mult" src="img/step-photo.webp" alt="" width="116" height="116" loading="lazy"><span class="step__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></li>
+          <li class="step" data-reveal><span class="step__num">2</span><p>Выберите сюжет и стиль книги</p><img class="mult" src="img/step-books.webp" alt="" width="74" height="84" loading="lazy"><span class="step__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></li>
+          <li class="step" data-reveal><span class="step__num">3</span><p>Персонализируйте историю</p><img class="mult" src="img/step-hat.webp" alt="" width="86" height="94" loading="lazy"><span class="step__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></li>
+          <li class="step" data-reveal><span class="step__num">4</span><p>Получите готовую книгу и дарите радость!</p><img class="mult" src="img/step-gift.webp" alt="" width="90" height="104" loading="lazy"></li>
         </ol>
       </div>
     </section>
@@ -183,13 +184,13 @@
 
   <footer class="cta">
     <div class="container cta__in">
-      <img class="cta__gift" src="img/footer-gift.webp" alt="" width="222" height="214" loading="lazy">
-      <div class="cta__text">
+      <img class="cta__gift" data-reveal src="img/footer-gift.webp" alt="" width="222" height="214" loading="lazy">
+      <div class="cta__text" data-reveal>
         <h2>Подарите ребёнку <br>личную сказку!</h2>
         <p>Создайте книгу прямо сейчас и подарите незабываемые эмоции</p>
       </div>
-      <a class="btn btn--lime btn--lg" href="#how">Создать книгу <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-      <div class="cta__brand">
+      <a class="btn btn--lime btn--lg" data-reveal href="#how">Создать книгу <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <div class="cta__brand" data-reveal>
         <a class="logo logo--light" href="#top"><img src="img/footer-logo.webp" alt="" width="46" height="40">BookMagic</a>
         <ul class="cta__links">
           <li><a href="#top">Главная</a></li>
@@ -247,5 +248,8 @@
       show(tabs[0]);
     })();
   </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="magic.js?v=1" defer></script>
 </body>
 </html>

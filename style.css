@@ -1,8 +1,8 @@
 /* Hallmark · shape: Narrative Workflow · genre: playful · theme: Sticker (deal 2/3, seed telegram--pdf-9041·0215d159·2026-12-09·r0) · job: listen · draw: a8c9ba
- * hero: Banner · nav: floating pill · footer: letter close · imagery: the product (book covers in type, every page rendered by the bot) · signature: the four demo covers as die-cut stickers on the first screen · sticker: sheet
+ * hero: Banner · nav: floating pill · footer: letter close · imagery: the product (paper-cut covers on the stickers, every page in the reader) · signature: the four demo covers as die-cut stickers on the first screen · sticker: sheet
  * axes: light/display-heavy/chromatic-magenta · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: P, a demo page argues little; it leads with the four real books and says plainly that the art is not there yet */
-/* Hallmark · waive 83 · the eleven pictures are pages of one book in the reader rail, no photographs on the page · the reader block shows the product itself, every page the bot renders */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: P, a demo page argues little; it leads with the four real books and says plainly who drew the demo art */
+/* Hallmark · waive 83 · the pictures are the four book covers and the pages of one book in the reader rail, no photographs on the page · the reader block shows the product itself, every page the bot renders */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -46,9 +46,11 @@ section { padding-block: var(--section-gap-s); }
 
 /* the four books, die-cut */
 .books { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); margin: 0; padding: 0; list-style: none; }
-.book { display: flex; flex-direction: column; gap: var(--space-md); aspect-ratio: 3 / 4; padding: var(--space-xl) var(--space-lg); border: 6px solid var(--color-white); border-radius: var(--radius-card); box-shadow: var(--shadow-card); text-decoration: none; rotate: var(--tilt); transition: translate var(--dur-short) var(--ease-out), rotate var(--dur-short) var(--ease-out); }
+.books > li { display: grid; }
+.book { display: flex; flex-direction: column; gap: var(--space-md); padding: var(--space-md) var(--space-md) var(--space-lg); border: 6px solid var(--color-white); border-radius: var(--radius-card); box-shadow: var(--shadow-card); text-decoration: none; rotate: var(--tilt); transition: translate var(--dur-short) var(--ease-out), rotate var(--dur-short) var(--ease-out); }
 .book:hover { translate: 0 -2px; rotate: calc(var(--tilt) + 1deg); }
 .book:active { translate: 4px 5px; box-shadow: var(--shadow-press); }
+.book__cover { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: calc(var(--radius-card) - 8px); }
 .book h3 { font-size: var(--text-xl); max-width: 14ch; }
 .book__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-top: auto; }
 .book__open { font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
@@ -117,7 +119,6 @@ section { padding-block: var(--section-gap-s); }
   .spread .blank { display: none; }
   .spread > li { scroll-snap-align: start; }
   .books, .steps { grid-template-columns: minmax(0, 1fr); }
-  .book { aspect-ratio: auto; min-height: 320px; }
   .step, .step:nth-child(even) { margin-top: 0; }
   .nav__mark { font-size: var(--text-sm); }
 }

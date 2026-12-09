@@ -217,6 +217,11 @@ h1, h2 { color: var(--ink); font-weight: 800; line-height: 1.08; letter-spacing:
   .arrow--next { right: -14px; }
   .steps { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 360px) {
+  .nav .logo { gap: 6px; font-size: 16px; }
+  .nav .logo img { width: 32px; }
+  .nav .btn--sm .ico { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }

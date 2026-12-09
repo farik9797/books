@@ -108,13 +108,11 @@ h1, h2 { color: var(--ink); font-weight: 800; line-height: 1.08; letter-spacing:
 .chip:hover { background: rgb(255 255 255 / 0.22); }
 .chip[aria-selected="true"] { background: var(--lime); color: var(--ink); }
 .viewer { position: relative; }
-.frame { position: relative; padding: 10px 10px 16px; border-radius: 16px; background: linear-gradient(180deg, #2f3a9e, #1f2670); box-shadow: 0 26px 40px rgb(10 5 40 / 0.45); }
-.frame::after { content: ""; position: absolute; top: 10px; bottom: 16px; left: 50%; width: 46px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgb(0 0 0 / 0.22), transparent); pointer-events: none; }
-.spread { display: grid; grid-auto-flow: column; grid-auto-columns: 50%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 8px; }
+.frame { position: relative; overflow: hidden; border-radius: 16px; box-shadow: 0 26px 40px rgb(10 5 40 / 0.45); }
+.spread { display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
 .spread::-webkit-scrollbar { display: none; }
-.spread > li:nth-child(odd) { scroll-snap-align: start; }
-.spread img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #fbf7ee; }
-.spread .blank { background: #26307f; }
+.spread > li { scroll-snap-align: start; }
+.spread img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; background: var(--night); }
 .arrow { position: absolute; top: 50%; z-index: 2; display: grid; place-items: center; width: 46px; height: 46px; border: 0; border-radius: 50%; background: #fff; color: var(--ink); box-shadow: 0 8px 20px rgb(10 5 40 / 0.3); cursor: pointer; transform: translateY(-50%); transition: transform 0.2s ease, opacity 0.2s ease; }
 .arrow--prev { left: -23px; }
 .arrow--next { right: -23px; }
@@ -209,10 +207,9 @@ h1, h2 { color: var(--ink); font-weight: 800; line-height: 1.08; letter-spacing:
   .nav__in { gap: 12px; }
   .logo { font-size: 18px; }
   .hero__actions .btn { flex: 1 1 100%; justify-content: center; }
-  .spread { grid-auto-columns: 100%; }
-  .spread .blank { display: none; }
-  .spread > li { scroll-snap-align: start; }
-  .frame::after { display: none; }
+  /* разворот вдвое шире экрана: листаем половинками, сначала картинка, потом текст */
+  .spread { grid-auto-columns: 200%; }
+  .spread img { scroll-snap-align: end; }
   .arrow--prev { left: -14px; }
   .arrow--next { right: -14px; }
   .steps { grid-template-columns: minmax(0, 1fr); }

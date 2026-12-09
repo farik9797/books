@@ -5,14 +5,14 @@
   --text: #3d3566;
   --muted: #6b6391;
   --violet: #8b2cf5;
-  --violet-2: #b13dff;
-  --violet-text: #a12ffb;
+  --violet-2: #a734fc;
+  --violet-text: #9a26f5;
   --night: #2b1b5e;
   --night-2: #5a39cd;
   --lime: #d4f548;
   --lime-2: #bde536;
   --card: #ffffff;
-  --soft: #d9d0ff;
+  --soft: #ebe5ff;
   --shadow: 0 12px 32px rgb(84 52 170 / 0.12);
   --radius: 20px;
   --radius-lg: 28px;
@@ -142,7 +142,7 @@ h1, h2 { color: var(--ink); font-weight: 800; line-height: 1.08; letter-spacing:
 .cta { position: relative; padding: 40px 0 28px; color: #fff; overflow: hidden;
   background:
     radial-gradient(60% 120% at 50% -40%, rgb(150 110 255 / 0.55), transparent 60%),
-    linear-gradient(100deg, #6a45e1 0%, #3f2896 40%, #241757 100%); }
+    linear-gradient(100deg, #5c3bd4 0%, #3f2896 40%, #241757 100%); }
 .cta::before { content: ""; position: absolute; inset: -60px -10% auto; height: 120px; border-radius: 50%; background: var(--bg); }
 .cta__in { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 32px; padding-top: 40px; }
 .cta__gift { width: 200px; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent); mask-image: radial-gradient(closest-side, #000 72%, transparent); }
@@ -155,7 +155,7 @@ h1, h2 { color: var(--ink); font-weight: 800; line-height: 1.08; letter-spacing:
 .cta__links a { font-size: 13px; font-weight: 500; text-decoration: none; color: #fff; }
 .cta__links a:hover { color: var(--lime); }
 .cta a:focus-visible, .panel :focus-visible { outline-color: var(--lime); }
-.cta__note { position: relative; margin-top: 26px; color: #b9addf; font-size: 13px; text-align: center; }
+.cta__note { position: relative; margin-top: 26px; color: var(--soft); font-size: 13px; text-align: center; }
 
 @media (max-width: 1100px) {
   .steps { gap: 28px; }
